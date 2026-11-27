@@ -3,8 +3,8 @@
 /* ---------- 1. CONFIGURACIÓN EDITABLE (datos de DEMOSTRACIÓN) ---------- */
 const CONFIG = {
   company: "TACURIS EXCAVACIONES",
-  whatsapp: "593999999999",          // Formato internacional, sin + ni espacios
-  phone: "+593 99 999 9999",         // DEMO
+  whatsapp: "593983516254",          // Formato internacional, sin + ni espacios
+  phone: "+593 98 351 6254",         // DEMO
   email: "info@ejemplo.com",         // DEMO
   address: "Cuenca, Ecuador (dirección de ejemplo)", // DEMO
   social: { facebook: "https://facebook.com/", instagram: "https://instagram.com/", tiktok: "https://tiktok.com/" },
@@ -22,9 +22,9 @@ const U = id => id.includes('/') || id.includes('.')
 
 
 const SERVICES = [
-  { name: "Excavaciones en general", img: U("1581094794329-c8112a89af12"), desc: "Excavación para cimientos, zanjas, cisternas y vías con maquinaria adecuada a cada terreno." },
-  { name: "Movimiento de tierras", img: U("1541888946425-d81bb19240f5"), desc: "Corte, relleno, nivelación y transporte de material para dejar su terreno listo para construir." },
-  { name: "Demolición y limpieza de terrenos", img: U("1590496793929-36417d3117de"), desc: "Demolición controlada, retiro de escombros y limpieza de lotes." }
+  { name: "Excavaciones en general", img: U("assets/img/excavaciongeneral.jpg"), desc: "Excavación para cimientos, zanjas, cisternas y vías con maquinaria adecuada a cada terreno." },
+  { name: "Movimiento de tierras", img: U("assets/img/movimientotierra.jpg"), desc: "Corte, relleno, nivelación y transporte de material para dejar su terreno listo para construir." },
+  { name: "Demolición y limpieza de terrenos", img: U("assets/img/demolicion.jpg"), desc: "Demolición controlada, retiro de escombros y limpieza de lotes." }
 
 ];
 
@@ -32,18 +32,17 @@ const SERVICES = [
 const MATERIALS = [
   { name: "Arena", img: U("assets/img/arena.jpg"), desc: "Arena para hormigón, mortero y acabados." },
   { name: "Ripio", img: U("assets/img/ripio.jpg"), desc: "Piedra para cimientos, muros de contención y obras de drenaje." },
-  { name: "Piedra de río", img: U("1615715745078-a4a6ae1ca2d7"), desc: "Grava en distintas granulometrías para hormigón y bases de vías." },
-  { name: "Piedra de cantera", img: U("1581094288338-2314dddb7ece"), desc: "Material compactable para mejorar suelos y construir plataformas." },
-  { name: "Grava", img: U("1589939705384-5185137a7f0f"), desc: "Consulte por otros materiales y disponibilidad según su obra." },
-  { name: "Mejoramiento", img: U("1589939705384-5185137a7f0f"), desc: "Consulte por otros materiales y disponibilidad según su obra." },
-  { name: "Tierra Negra", img: U("1589939705384-5185137a7f0f"), desc: "Consulte por otros materiales y disponibilidad según su obra." }
+  { name: "Piedra de río", img: U("assets/img/piedrario.jpg"), desc: "Grava en distintas granulometrías para hormigón y bases de vías." },
+  { name: "Piedra de cantera", img: U("assets/img/piedracantera.jpg"), desc: "Material compactable para mejorar suelos y construir plataformas." },
+  { name: "Grava", img: U("assets/img/grava.jpg"), desc: "Consulte por otros materiales y disponibilidad según su obra." },
+  { name: "Mejoramiento", img: U("assets/img/mejoramiento.jpg"), desc: "Consulte por otros materiales y disponibilidad según su obra." },
+  { name: "Tierra Negra", img: U("assets/img/tierranegra.jpg"), desc: "Consulte por otros materiales y disponibilidad según su obra." }
 ];
 
 
 const MACHINERY = [
-  { name: "Excavadora", img: U("1581094794329-c8112a89af12"), desc: "Ideal para excavaciones, zanjas, cisternas y movimiento de tierras." },
-  { name: "Volqueta", img: U("1541888946425-d81bb19240f5"), desc: "Transporte de material pétreo, relleno y desalojo de escombros." },
-  { name: "Retroexcavadora", img: U("1621905252507-b35492cc74b4"), desc: "Versátil para carga, excavación y trabajos en espacios reducidos." }
+  { name: "Bobcat", img: U("assets/img/bobcat.jpg"), desc: "Ideal para excavaciones, zanjas, cisternas y movimiento de tierras." },
+  { name: "Retroexcavadora", img: U("assets/img/retroexcavadora.jpg"), desc: "Versátil para carga, excavación y trabajos en espacios reducidos." }
 ];
 
 /* ---------- 3. UTILIDADES ---------- */
