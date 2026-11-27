@@ -30,19 +30,55 @@ const SERVICES = [
 
 
 const MATERIALS = [
-  { name: "Arena", img: U("assets/img/arena.jpg"), desc: "Arena para hormigón, mortero y acabados." },
-  { name: "Ripio", img: U("assets/img/ripio.jpg"), desc: "Piedra para cimientos, muros de contención y obras de drenaje." },
-  { name: "Piedra de río", img: U("assets/img/piedrario.jpg"), desc: "Grava en distintas granulometrías para hormigón y bases de vías." },
-  { name: "Piedra de cantera", img: U("assets/img/piedracantera.jpg"), desc: "Material compactable para mejorar suelos y construir plataformas." },
-  { name: "Grava", img: U("assets/img/grava.jpg"), desc: "Consulte por otros materiales y disponibilidad según su obra." },
-  { name: "Mejoramiento", img: U("assets/img/mejoramiento.jpg"), desc: "Consulte por otros materiales y disponibilidad según su obra." },
-  { name: "Tierra Negra", img: U("assets/img/tierranegra.jpg"), desc: "Consulte por otros materiales y disponibilidad según su obra." }
+  {
+    name: "Arena",
+    img: "assets/img/arena.jpg",
+    desc: "Material ideal para mezclas de hormigón, morteros y trabajos de construcción."
+  },
+  {
+    name: "Ripio",
+    img: "assets/img/ripio.jpg",
+    desc: "Material pétreo para la elaboración de hormigón y diferentes trabajos de construcción."
+  },
+  {
+    name: "Piedra de río",
+    img: "assets/img/piedrario.jpg",
+    desc: "Piedra natural para obras de construcción, drenajes y adecuación de espacios."
+  },
+  {
+    name: "Piedra de cantera",
+    img: "assets/img/piedracantera.jpg",
+    desc: "Piedra extraída de cantera para trabajos de construcción y obras civiles."
+  },
+  {
+    name: "Grava",
+    img: "assets/img/grava.jpg",
+    desc: "Material granular para mezclas, bases y trabajos de construcción."
+  },
+  {
+    name: "Mejoramiento",
+    img: "assets/img/mejoramiento.jpg",
+    desc: "Material seleccionado y compactable para nivelar terrenos y preparar bases de construcción."
+  },
+  {
+    name: "Tierra negra",
+    img: "assets/img/tierranegra.jpg",
+    desc: "Tierra fértil ideal para jardines, áreas verdes y trabajos de jardinería."
+  }
 ];
 
 
 const MACHINERY = [
-  { name: "Bobcat", img: U("assets/img/bobcat.jpg"), desc: "Ideal para excavaciones, zanjas, cisternas y movimiento de tierras." },
-  { name: "Retroexcavadora", img: U("assets/img/retroexcavadora.jpg"), desc: "Versátil para carga, excavación y trabajos en espacios reducidos." }
+  {
+    name: "Bobcat",
+    img: "assets/img/bobcat.jpg",
+    desc: "Perfecta para limpieza, nivelación, carga de material y trabajos en espacios reducidos."
+  },
+  {
+    name: "Retroexcavadora",
+    img: "assets/img/retroexcavadora.jpg",
+    desc: "Ideal para excavaciones, zanjas, cimentaciones, carga y movimiento de tierras."
+  }
 ];
 
 /* ---------- 3. UTILIDADES ---------- */
