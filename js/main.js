@@ -2,11 +2,11 @@
 
 /* ---------- 1. CONFIGURACIÓN EDITABLE (datos de DEMOSTRACIÓN) ---------- */
 const CONFIG = {
-  company: "TACURIS EXCAVACIONES",
+  company: "TACURI EXCAVACIONES",
   whatsapp: "593983516254",          // Formato internacional, sin + ni espacios
   phone: "+593 98 351 6254",         // DEMO
-  email: "info@ejemplo.com",         // DEMO
-  address: "Cuenca, Ecuador (dirección de ejemplo)", // DEMO
+  email: "excavacionestacuri@gmail.com",         // DEMO
+  address: "Cuenca, Ecuador", // DEMO
   social: { facebook: "https://facebook.com/", instagram: "https://instagram.com/", tiktok: "https://tiktok.com/" },
   // Pegue aquí el enlace "Insertar mapa" de Google Maps (src del iframe). Por defecto: Cuenca.
   mapEmbed: "https://www.google.com/maps?q=Cuenca,Ecuador&output=embed",
